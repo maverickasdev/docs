@@ -104,9 +104,10 @@ const config: Config = {
           sidebarId: 'assetsGuideSidebar',
           docsPluginId: 'assets-guide',
           position: 'left',
-          label: 'Assets Guide',
+          label: 'APIs',
         },
-        { to: '/blog', label: 'Blog', position: 'left' },
+        // { to: '/blog', label: 'Blog', position: 'left' },
+        { to: '/showcase', label: 'Showcase', position: 'left' },
         {
           href: 'https://github.com/facebook/docusaurus',
           label: 'GitHub',

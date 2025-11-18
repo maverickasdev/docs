@@ -2,9 +2,9 @@
 sidebar_position: 0
 ---
 
-# Assets Guide
+# APIs
 
-Welcome to the Assets Guide! This section provides step-by-step instructions for:
+Welcome to the APIs! This section provides step-by-step instructions for:
 
 - **Exporting Unity projects** - Configure Unity settings and export your project for React Native integration
 - **Building Unity artifacts** - Create the necessary build artifacts for Android and iOS platforms
