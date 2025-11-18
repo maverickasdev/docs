@@ -1,0 +1,71 @@
+Table of Contents
+
+Introduction
+1.1 What is @azesmway/react-native-unity
+1.2 Features
+1.3 Supported Platforms
+1.4 Requirements
+
+Installation
+2.1 Installing the Package
+2.2 Project Folder Structure
+2.3 Dependencies & Compatibility
+
+Unity Project Setup
+3.1 Preparing the Unity Project
+3.2 Build Settings (Android / iOS)
+3.3 Exporting Unity Build
+
+React Native Integration
+4.1 Folder Placement for Unity Builds
+4.2 File Structure Overview
+
+Platform Integration Steps
+5.1 Android Setup
+- Updating Gradle Files
+- Adding unityLibrary
+- Configuring StreamingAssets & Build Settings
+- Permissions
+5.2 iOS Setup
+- Adding UnityFramework.framework
+- Updating Podspec & Podfile
+- Xcode Configuration
+- Info.plist Requirements
+
+API Usage
+6.1 Importing UnityView
+6.2 UnityView Props
+6.3 Communicating React Native → Unity
+6.4 Communicating Unity → React Native
+6.5 Managing Unity Lifecycle (pause, unload, etc.)
+
+Examples
+7.1 Minimal App.js Example
+7.2 Example Message Handling
+7.3 Fullscreen & Custom UI Examples
+
+Configuration Options
+8.1 Available Props
+8.2 Platform-Specific Settings
+8.3 Performance Notes
+
+Troubleshooting
+9.1 Android Build Issues
+9.2 iOS Build Issues
+9.3 Communication Not Working
+9.4 Common Unity Export Errors
+
+Best Practices
+10.1 Structuring the Unity Project
+10.2 Optimization Tips
+10.3 Large Build Size Management
+
+Versioning & Changelog
+11.1 Updates
+11.2 Breaking Changes
+11.3 Migration Notes
+
+References & Resources
+12.1 NPM Package
+12.2 GitHub Repository
+12.3 Tutorials & Articles

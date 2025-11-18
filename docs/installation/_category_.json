@@ -1,0 +1,9 @@
+{
+  "label": "Installation",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "description": "Learn how to install and set up @azesmway/react-native-unity in your React Native project."
+  }
+}
+

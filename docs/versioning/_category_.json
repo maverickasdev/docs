@@ -1,0 +1,9 @@
+{
+  "label": "Versioning & Changelog",
+  "position": 11,
+  "link": {
+    "type": "generated-index",
+    "description": "Version history, updates, and migration guides."
+  }
+}
+
