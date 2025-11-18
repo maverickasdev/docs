@@ -5,8 +5,8 @@ import type * as Preset from '@docusaurus/preset-classic';
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 const config: Config = {
-  title: 'Docusaurus Plugin',
-  tagline: 'Dinosaurs are cool',
+  title: 'Unity RN Docs',
+  tagline: 'Embed Unity content in your React Native app',
   favicon: 'img/favicon.ico',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
@@ -75,7 +75,7 @@ const config: Config = {
       respectPrefersColorScheme: true,
     },
     navbar: {
-      title: 'Developer Documentation Outline',
+      title: 'Unity RN Docs',
       logo: {
         alt: 'My Site Logo',
         src: 'img/logo.svg',
@@ -138,7 +138,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} My Project, Inc. Built with Docusaurus.`,
+      copyright: `Copyright © ${new Date().getFullYear()} Unity RN Docs.`,
     },
     prism: {
       theme: prismThemes.github,

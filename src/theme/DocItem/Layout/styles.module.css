@@ -1,0 +1,15 @@
+.pdfButtonContainer {
+  display: flex;
+  justify-content: flex-end;
+  padding: 1rem 0;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+}
+
+@media (max-width: 768px) {
+  .pdfButtonContainer {
+    padding: 0.75rem 0;
+    margin-bottom: 0.75rem;
+  }
+}
+
