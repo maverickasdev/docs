@@ -271,8 +271,23 @@ export default function PDFDownloadButton(): React.JSX.Element {
     setIsGenerating(true);
     
     try {
-      // Get the main content element
-      const contentElement = document.querySelector('.theme-doc-markdown') as HTMLElement;
+      // Try multiple selectors to find content element (works for both docs and assets-guide)
+      const contentSelectors = [
+        '.theme-doc-markdown',
+        'article .markdown',
+        'article',
+        '[class*="markdown"]',
+        'main article',
+      ];
+      
+      let contentElement: HTMLElement | null = null;
+      for (const selector of contentSelectors) {
+        const found = document.querySelector(selector) as HTMLElement;
+        if (found && found.textContent && found.textContent.trim().length > 50) {
+          contentElement = found;
+          break;
+        }
+      }
       
       if (!contentElement) {
         throw new Error('Content element not found');

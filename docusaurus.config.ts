@@ -68,6 +68,18 @@ const config: Config = {
     ],
   ],
 
+  plugins: [
+    [
+      '@docusaurus/plugin-content-docs',
+      {
+        id: 'assets-guide',
+        path: 'assets-guide',
+        routeBasePath: 'assets-guide',
+        sidebarPath: './assets-guide-sidebars.ts',
+      },
+    ],
+  ],
+
   themeConfig: {
     // Replace with your project's social card
     image: 'img/docusaurus-social-card.jpg',
@@ -85,7 +97,14 @@ const config: Config = {
           type: 'docSidebar',
           sidebarId: 'tutorialSidebar',
           position: 'left',
-          label: 'Tutorial',
+          label: 'Docs',
+        },
+        {
+          type: 'docSidebar',
+          sidebarId: 'assetsGuideSidebar',
+          docsPluginId: 'assets-guide',
+          position: 'left',
+          label: 'Assets Guide',
         },
         { to: '/blog', label: 'Blog', position: 'left' },
         {
